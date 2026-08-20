@@ -1,0 +1,26 @@
+{
+    "resourceType": "Observation",
+    "id": "circunferencia-abdominal-001",
+    "meta": {
+        "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+        ]
+    },
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoObservacao",
+                "code": "CA",
+                "display": "Circunferência Abdominal"
+            }
+        ],
+        "text": "Circunferência Abdominal"
+    },
+    "valueQuantity": {
+        "value": 92.5,
+        "unit": "cm",
+        "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+        "code": "cm"
+    }
+}

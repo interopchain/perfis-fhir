@@ -1,0 +1,50 @@
+{
+    "resourceType": "Observation",
+    "id": "medicao-altura-001",
+    "meta": {
+        "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+        ]
+    },
+    "extension": [
+        {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrigemMedida",
+            "valueCodeableConcept": {
+                "coding": [
+                    {
+                        "system": "http://loinc.org",
+                        "code": "3137-7",
+                        "display": "Body height Measured"
+                    }
+                ],
+                "text": "Medido"
+            }
+        }
+    ],
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+                "code": "0101040016",
+                "display": "MEDIÇÃO DE ALTURA"
+            }
+        ],
+        "text": "Medição de Altura"
+    },
+    "valueQuantity": {
+        "value": 172,
+        "unit": "cm",
+        "system": "http://hl7.org/fhir/ValueSet/ucum-bodylength",
+        "code": "cm"
+    },
+    "method": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                "code": "1",
+                "display": "Em pé"
+            }
+        ]
+    }
+}

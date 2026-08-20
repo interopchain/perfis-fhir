@@ -1,0 +1,50 @@
+{
+    "resourceType": "Observation",
+    "id": "medicao-peso-001",
+    "meta": {
+        "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+        ]
+    },
+    "extension": [
+        {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRoupasUsadasMedicao",
+            "valueCodeableConcept": {
+                "coding": [
+                    {
+                        "system": "http://loinc.org",
+                        "code": "LA11873-9",
+                        "display": "Street clothes & shoes"
+                    }
+                ],
+                "text": "Roupas e sapatos de rua"
+            }
+        }
+    ],
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+                "code": "0101040083",
+                "display": "MEDIÇÃO DE PESO"
+            }
+        ],
+        "text": "Medição de Peso"
+    },
+    "valueQuantity": {
+        "value": 72.8,
+        "unit": "kg",
+        "system": "http://hl7.org/fhir/ValueSet/ucum-bodyweight",
+        "code": "kg"
+    },
+    "method": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                "code": "1",
+                "display": "Em pé"
+            }
+        ]
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "resourceType": "Observation",
+    "id": "glicose-intersticial-cgm-001",
+    "meta": {
+        "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+        ]
+    },
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "99504-3",
+                "display": "Glucose [Mass/volume] in Interstitial fluid"
+            }
+        ],
+        "text": "Glicose intersticial"
+    },
+    "valueQuantity": {
+        "value": 120,
+        "unit": "mg/dL",
+        "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+        "code": "mg/dL"
+    },
+    "bodySite": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+                "code": "1",
+                "display": "Braço direito"
+            }
+        ]
+    },
+    "method": {
+        "coding": [
+            {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                "code": "2",
+                "display": "Sentado"
+            }
+        ]
+    }
+}
