@@ -12,10 +12,10 @@
             {
                 "system": "http://loinc.org",
                 "code": "8480-6",
-                "display": "Systolic blood pressure"
+                "display": "Pressão Arterial Sistólica"
             }
         ],
-        "text": "Systolic blood pressure"
+        "text": "Pressão Arterial Sistólica"
     },
     "valueQuantity": {
         "value": 120,
@@ -27,8 +27,8 @@
         "coding": [
             {
                 "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
-                "code": "1",
-                "display": "Pulso Esquerdo"
+                "code": "6",
+                "display": "Pulso esquerdo"
             }
         ]
     },

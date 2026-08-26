@@ -1,6 +1,6 @@
 {
     "resourceType": "Observation",
-    "id": "pressao-arterial-sistolica-001",
+    "id": "pressao-arterial-diastolica-001",
     "meta": {
         "profile": [
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
@@ -12,10 +12,10 @@
             {
                 "system": "http://loinc.org",
                 "code": "8462-4",
-                "display": "Diastolic blood pressure"
+                "display": "Pressão Arterial Diastólica"
             }
         ],
-        "text": "Diastolic blood pressure"
+        "text": "Pressão Arterial Diastólica"
     },
     "valueQuantity": {
         "value": 80,
@@ -27,8 +27,8 @@
         "coding": [
             {
                 "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
-                "code": "1",
-                "display": "Pulso Esquerdo"
+                "code": "6",
+                "display": "Pulso esquerdo"
             }
         ]
     },
