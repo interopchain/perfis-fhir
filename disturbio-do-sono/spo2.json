@@ -1,0 +1,28 @@
+{
+    "resourceType": "Observation",
+    "id": "199464",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "59408-5",
+                "display": "Saturacao de oxigenio no sangue arterial por oximetria de pulso"
+            }
+        ],
+        "text": "SpO2 (Minima)"
+    },
+    "subject": {
+        "reference": "Patient/2.16.840.1.113883.13.237-00000000191"
+    },
+    "effectiveDateTime": "2026-07-30T17:38:13-03:00",
+    "valueQuantity": {
+        "value": 84,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+    },
+    "method": {
+        "text": "Galaxy Watch8 - WATCH - SM-L320 - Samsung Electronics"
+    }
+}

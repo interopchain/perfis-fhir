@@ -1,0 +1,21 @@
+{
+    "resourceType": "Observation",
+    "id": "199460",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "93829-0",
+                "display": "Duracao do sono REM"
+            }
+        ]
+    },
+    "valueQuantity": {
+        "value": 81,
+        "unit": "min"
+    },
+    "method": {
+        "text": "Galaxy Watch8"
+    }
+}

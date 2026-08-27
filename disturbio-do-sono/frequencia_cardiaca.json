@@ -1,0 +1,28 @@
+{
+    "resourceType": "Observation",
+    "id": "199467",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "8867-4",
+                "display": "Frequencia Cardiaca"
+            }
+        ],
+        "text": "Frequencia Cardiaca"
+    },
+    "subject": {
+        "reference": "Patient/2.16.840.1.113883.13.237-00000000191"
+    },
+    "effectiveDateTime": "2026-07-30T17:38:15-03:00",
+    "valueQuantity": {
+        "value": 81,
+        "unit": "beats/min",
+        "system": "http://unitsofmeasure.org",
+        "code": "/min"
+    },
+    "method": {
+        "text": "Galaxy Watch8 - WATCH - SM-L320 - Samsung Electronics"
+    }
+}
