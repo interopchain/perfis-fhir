@@ -1,0 +1,595 @@
+{
+  "resourceType": "Bundle",
+  "id": "aos-exemplos-interopchain",
+  "type": "collection",
+  "timestamp": "2026-07-30T17:40:00-03:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:galaxy-watch8-001",
+      "resource": {
+        "resourceType": "Device",
+        "id": "galaxy-watch8-001",
+        "manufacturer": "Samsung Electronics",
+        "deviceName": [
+          {
+            "name": "Galaxy Watch8",
+            "type": "model-name"
+          },
+          {
+            "name": "Galaxy Watch8 Bluetooth 40 mm",
+            "type": "user-friendly-name"
+          }
+        ],
+        "modelNumber": "SM-L320",
+        "type": {
+          "text": "Smartwatch"
+        },
+        "version": [
+          {
+            "type": {
+              "text": "Firmware do relógio"
+            },
+            "value": "1.0.0"
+          },
+          {
+            "type": {
+              "text": "Algoritmo de sono"
+            },
+            "value": "2.5.0"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199464",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199464",
+        "meta": {
+          "profile": [
+            "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-vitalsigns"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            },
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            },
+            {
+              "system": "https://cloud.fluxmed.com.br/CodeSystem/aos-metricas",
+              "code": "spo2-minima",
+              "display": "SpO2 mínima durante o sono"
+            }
+          ],
+          "text": "SpO2 (Mínima)"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:38:13-03:00",
+        "issued": "2026-07-30T17:38:13-03:00",
+        "valueQuantity": {
+          "value": 84,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199463",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199463",
+        "meta": {
+          "profile": [
+            "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-vitalsigns"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            },
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            },
+            {
+              "system": "https://cloud.fluxmed.com.br/CodeSystem/aos-metricas",
+              "code": "spo2-media",
+              "display": "SpO2 média durante o sono"
+            }
+          ],
+          "text": "SpO2 (Média)"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:38:12-03:00",
+        "issued": "2026-07-30T17:38:12-03:00",
+        "valueQuantity": {
+          "value": 96.3,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199465",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199465",
+        "meta": {
+          "profile": [
+            "https://cloud.fluxmed.com.br/StructureDefinition/aos-telemetria-sono"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "activity",
+                "display": "Activity"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://cloud.fluxmed.com.br/CodeSystem/aos-metricas",
+              "code": "spo2-tempo-abaixo-90",
+              "display": "Tempo com SpO2 abaixo de 90%"
+            }
+          ],
+          "text": "SpO2: tempo abaixo de 90%"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectivePeriod": {
+          "start": "2026-07-29T22:30:00-03:00",
+          "end": "2026-07-30T06:30:00-03:00"
+        },
+        "issued": "2026-07-30T17:38:14-03:00",
+        "valueQuantity": {
+          "value": 189.7,
+          "unit": "s",
+          "system": "http://unitsofmeasure.org",
+          "code": "s"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199462",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199462",
+        "meta": {
+          "profile": [
+            "https://cloud.fluxmed.com.br/StructureDefinition/aos-telemetria-sono"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "activity",
+                "display": "Activity"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "93831-6",
+              "display": "Deep sleep duration"
+            }
+          ],
+          "text": "Sono: Profundo"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectivePeriod": {
+          "start": "2026-07-29T22:30:00-03:00",
+          "end": "2026-07-30T06:30:00-03:00"
+        },
+        "issued": "2026-07-30T17:38:11-03:00",
+        "valueQuantity": {
+          "value": 73,
+          "unit": "min",
+          "system": "http://unitsofmeasure.org",
+          "code": "min"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199460",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199460",
+        "meta": {
+          "profile": [
+            "https://cloud.fluxmed.com.br/StructureDefinition/aos-telemetria-sono"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "activity",
+                "display": "Activity"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "93829-0",
+              "display": "REM sleep duration"
+            }
+          ],
+          "text": "Sono: REM"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectivePeriod": {
+          "start": "2026-07-29T22:30:00-03:00",
+          "end": "2026-07-30T06:30:00-03:00"
+        },
+        "issued": "2026-07-30T17:38:10-03:00",
+        "valueQuantity": {
+          "value": 81,
+          "unit": "min",
+          "system": "http://unitsofmeasure.org",
+          "code": "min"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199467",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199467",
+        "meta": {
+          "profile": [
+            "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-vitalsigns"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Frequência Cardíaca"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:38:15-03:00",
+        "issued": "2026-07-30T17:38:15-03:00",
+        "valueQuantity": {
+          "value": 81,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199468-sistolica",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199468-sistolica",
+        "meta": {
+          "profile": [
+            "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-vitalsigns"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "Pressão Arterial Sistólica"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:38:16-03:00",
+        "issued": "2026-07-30T17:38:16-03:00",
+        "valueQuantity": {
+          "value": 120,
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:199468-diastolica",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "199468-diastolica",
+        "meta": {
+          "profile": [
+            "https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-vitalsigns"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "Pressão Arterial Diastólica"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:38:16-03:00",
+        "issued": "2026-07-30T17:38:16-03:00",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        },
+        "device": {
+          "reference": "urn:uuid:galaxy-watch8-001",
+          "display": "Galaxy Watch8"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:aos-berlin-001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "aos-berlin-001",
+        "meta": {
+          "profile": [
+            "https://cloud.fluxmed.com.br/StructureDefinition/aos-questionario"
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://cloud.fluxmed.com.br/CodeSystem/aos-instrumentos",
+              "code": "berlin",
+              "display": "Questionário de Berlin"
+            }
+          ],
+          "text": "Questionário de Berlin"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "effectiveDateTime": "2026-07-30T17:30:00-03:00",
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/qr-berlin-001"
+          }
+        ],
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "https://cloud.fluxmed.com.br/CodeSystem/aos-risco-berlin",
+              "code": "alto-risco",
+              "display": "Alto risco para AOS"
+            }
+          ]
+        },
+        "issued": "2026-07-30T17:30:00-03:00"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:aos-condition-001",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "aos-condition-001",
+        "meta": {
+          "profile": [
+            "https://cloud.fluxmed.com.br/StructureDefinition/aos-diagnostico"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRCID10",
+              "code": "G47.3",
+              "display": "Apneia do sono"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "78275009",
+              "display": "Obstructive sleep apnea syndrome (disorder)"
+            }
+          ],
+          "text": "Apneia Obstrutiva do Sono"
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/cpf",
+            "value": "00000000191"
+          }
+        },
+        "recordedDate": "2026-07-30"
+      }
+    }
+  ]
+}

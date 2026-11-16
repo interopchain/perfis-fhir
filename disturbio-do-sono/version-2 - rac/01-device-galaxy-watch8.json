@@ -1,0 +1,33 @@
+{
+  "resourceType": "Device",
+  "id": "galaxy-watch8-001",
+  "manufacturer": "Samsung Electronics",
+  "deviceName": [
+    {
+      "name": "Galaxy Watch8",
+      "type": "model-name"
+    },
+    {
+      "name": "Galaxy Watch8 Bluetooth 40 mm",
+      "type": "user-friendly-name"
+    }
+  ],
+  "modelNumber": "SM-L320",
+  "type": {
+    "text": "Smartwatch"
+  },
+  "version": [
+    {
+      "type": {
+        "text": "Firmware do relógio"
+      },
+      "value": "1.0.0"
+    },
+    {
+      "type": {
+        "text": "Algoritmo de sono"
+      },
+      "value": "2.5.0"
+    }
+  ]
+}
