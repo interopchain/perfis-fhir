@@ -1,0 +1,42 @@
+{
+    "resourceType": "Observation",
+    "id": "199468",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "85354-9",
+                "display": "Painel de pressao arterial"
+            }
+        ],
+        "text": "Pressao Arterial"
+    },
+    "subject": {
+        "reference": "Patient/2.16.840.1.113883.13.237-00000000191"
+    },
+    "effectiveDateTime": "2026-07-30T17:38:16-03:00",
+    "method": {
+        "text": "Galaxy Watch8"
+    },
+    "component": [
+        {
+            "code": {
+                "text": "Sistolica"
+            },
+            "valueQuantity": {
+                "value": 120,
+                "unit": "mmHg"
+            }
+        },
+        {
+            "code": {
+                "text": "Diastolica"
+            },
+            "valueQuantity": {
+                "value": 80,
+                "unit": "mmHg"
+            }
+        }
+    ]
+}

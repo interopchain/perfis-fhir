@@ -1,7 +1,7 @@
 {
     "resourceType": "Procedure",
+    "id": "procedimento-001",
     "meta": {
-        "lastUpdated": "2022-05-09T17:39:08.701859Z",
         "profile": [
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"
         ]
@@ -20,28 +20,28 @@
         }
     ],
     "status": "completed",
+    "subject": {
+        "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "52998224725"
+        }
+    },
     "code": {
         "coding": [
             {
                 "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
-                "code": "0301010048"
+                "code": "0301010064"
             }
         ]
     },
-    "subject": {
-        "identifier": {
-            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
-            "value": "819217217061851"
-        }
-    },
-    "performedDateTime": "2022-05-09",
+    "performedDateTime": "2026-10-30",
     "performer": [
         {
             "function": {
                 "coding": [
                     {
                         "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
-                        "code": "223605"
+                        "code": "223505"
                     }
                 ]
             },
@@ -54,7 +54,7 @@
             "onBehalfOf": {
                 "identifier": {
                     "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
-                    "value": "162338254590005"
+                    "value": "7320795"
                 }
             },
             "extension": [

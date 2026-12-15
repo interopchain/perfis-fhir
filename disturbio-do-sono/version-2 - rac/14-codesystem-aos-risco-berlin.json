@@ -1,0 +1,20 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "aos-risco-berlin",
+  "url": "https://cloud.fluxmed.com.br/CodeSystem/aos-risco-berlin",
+  "version": "0.1.0",
+  "name": "aos_risco_berlin",
+  "title": "Classe de risco do Questionário de Berlin (INTEROPCHAIN)",
+  "status": "draft",
+  "content": "complete",
+  "concept": [
+    {
+      "code": "alto-risco",
+      "display": "Alto risco para AOS"
+    },
+    {
+      "code": "baixo-risco",
+      "display": "Baixo risco para AOS"
+    }
+  ]
+}

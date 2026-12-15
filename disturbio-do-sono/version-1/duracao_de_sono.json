@@ -1,0 +1,28 @@
+{
+    "resourceType": "Observation",
+    "id": "199462",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "93831-6",
+                "display": "Duracao do sono profundo"
+            }
+        ],
+        "text": "Sono: Profundo"
+    },
+    "subject": {
+        "reference": "Patient/2.16.840.1.113883.13.237-00000000191"
+    },
+    "effectiveDateTime": "2026-07-30T17:38:11-03:00",
+    "valueQuantity": {
+        "value": 73,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+    },
+    "method": {
+        "text": "Galaxy Watch8 - WATCH - SM-L320 - Samsung Electronics"
+    }
+}

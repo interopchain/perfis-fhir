@@ -1,0 +1,465 @@
+{
+    "resourceType": "Bundle",
+    "id": "bundle-rac-interopchain-001",
+    "meta": {
+        "lastUpdated": "2026-08-27T10:00:00-03:00"
+    },
+    "language": "en",
+    "identifier": {
+        "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-3061",
+        "value": "INTEROPCHAIN-RAC-000001"
+    },
+    "type": "document",
+    "timestamp": "2026-08-27T10:00:00-03:00",
+    "entry": [
+        {
+            "fullUrl": "urn:uuid:composition-rac-001",
+            "resource": {
+                "resourceType": "Composition",
+                "id": "composition-rac-001",
+                "meta": {
+                    "lastUpdated": "2026-08-27T10:00:00-03:00",
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroAtendimentoClinico"
+                    ]
+                },
+                "language": "en",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Registro de Atendimento Clínico - Interopchain</p></div>"
+                },
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+                            "code": "RAC"
+                        }
+                    ]
+                },
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+                                "code": "04"
+                            }
+                        ]
+                    }
+                ],
+                "subject": {
+                    "identifier": {
+                        "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+                        "value": "12345678900"
+                    }
+                },
+                "date": "2026-08-27T09:30:00-03:00",
+                "author": [
+                    {
+                        "identifier": {
+                            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+                            "value": "2234567"
+                        }
+                    }
+                ],
+                "title": "Registro de Atendimento Clínico",
+                "section": [
+                    {
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:encounter-rac-001"
+                            },
+                            {
+                                "reference": "urn:uuid:procedure-rac-001"
+                            },
+                            {
+                                "reference": "urn:uuid:pressao-arterial-sistolica-001"
+                            },
+                            {
+                                "reference": "urn:uuid:pressao-arterial-diastolica-001"
+                            },
+                            {
+                                "reference": "urn:uuid:glicemia-capilar-001"
+                            },
+                            {
+                                "reference": "urn:uuid:glicose-intersticial-cgm-001"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:encounter-rac-001",
+            "resource": {
+                "resourceType": "Encounter",
+                "id": "encounter-rac-001",
+                "meta": {
+                    "lastUpdated": "2026-08-27T09:35:00-03:00",
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"
+                    ]
+                },
+                "language": "en",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Atendimento para monitoramento de paciente diabético.</p></div>"
+                },
+                "status": "finished",
+                "class": {
+                    "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+                    "code": "01"
+                },
+                "priority": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento",
+                            "code": "04"
+                        }
+                    ]
+                },
+                "subject": {
+                    "identifier": {
+                        "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+                        "value": "12345678900"
+                    }
+                },
+                "participant": [
+                    {
+                        "extension": [
+                            {
+                                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0",
+                                "valueCodeableConcept": {
+                                    "coding": [
+                                        {
+                                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+                                            "code": "223505"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+                                "valueInteger": 1
+                            }
+                        ],
+                        "type": [
+                            {
+                                "coding": [
+                                    {
+                                        "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
+                                        "code": "solicitante"
+                                    }
+                                ]
+                            }
+                        ],
+                        "individual": {
+                            "identifier": {
+                                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0",
+                                "value": "PROFISSIONAL-001"
+                            }
+                        }
+                    }
+                ],
+                "period": {
+                    "start": "2026-08-27T09:30:00-03:00",
+                    "end": "2026-08-27T10:00:00-03:00"
+                },
+                "location": [
+                    {
+                        "location": {
+                            "reference": "urn:uuid:location-rac-001"
+                        }
+                    }
+                ],
+                "serviceProvider": {
+                    "identifier": {
+                        "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+                        "value": "1234567"
+                    }
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:location-rac-001",
+            "resource": {
+                "resourceType": "Location",
+                "id": "location-rac-001",
+                "meta": {
+                    "lastUpdated": "2026-08-27T09:35:00-03:00",
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0"
+                    ]
+                },
+                "language": "en",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Unidade Básica de Saúde</p></div>"
+                },
+                "status": "active",
+                "name": "Unidade Básica de Saúde",
+                "mode": "kind"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:procedure-rac-001",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "procedure-rac-001",
+                "meta": {
+                    "lastUpdated": "2026-08-27T09:40:00-03:00",
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"
+                    ]
+                },
+                "identifier": [
+                    {
+                        "type": {
+                            "coding": [
+                                {
+                                    "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador",
+                                    "code": "AUTH"
+                                }
+                            ]
+                        },
+                        "value": "INTEROPCHAIN-PROC-001"
+                    }
+                ],
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+                            "code": "0301010048"
+                        }
+                    ]
+                },
+                "subject": {
+                    "identifier": {
+                        "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+                        "value": "PACIENTE-001"
+                    }
+                },
+                "performedDateTime": "2026-08-27T09:40:00-03:00",
+                "performer": [
+                    {
+                        "extension": [
+                            {
+                                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+                                "valueInteger": 1
+                            }
+                        ],
+                        "function": {
+                            "coding": [
+                                {
+                                    "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+                                    "code": "223505"
+                                }
+                            ]
+                        },
+                        "actor": {
+                            "identifier": {
+                                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0",
+                                "value": "815113499149874-3191384"
+                            }
+                        },
+                        "onBehalfOf": {
+                            "identifier": {
+                                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+                                "value": "2234567"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:pressao-arterial-sistolica-001",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "pressao-arterial-sistolica-001",
+                "meta": {
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+                    ]
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "8480-6",
+                            "display": "Pressão Arterial Sistólica"
+                        }
+                    ],
+                    "text": "Pressão Arterial Sistólica"
+                },
+                "valueQuantity": {
+                    "value": 120,
+                    "unit": "mmHg",
+                    "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+                    "code": "mm[Hg]"
+                },
+                "bodySite": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+                            "code": "6",
+                            "display": "Pulso esquerdo"
+                        }
+                    ]
+                },
+                "method": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                            "code": "2",
+                            "display": "Sentado"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:pressao-arterial-diastolica-001",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "pressao-arterial-diastolica-001",
+                "meta": {
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+                    ]
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "8462-4",
+                            "display": "Pressão Arterial Diastólica"
+                        }
+                    ],
+                    "text": "Pressão Arterial Diastólica"
+                },
+                "valueQuantity": {
+                    "value": 80,
+                    "unit": "mmHg",
+                    "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+                    "code": "mm[Hg]"
+                },
+                "bodySite": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+                            "code": "6",
+                            "display": "Pulso esquerdo"
+                        }
+                    ]
+                },
+                "method": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                            "code": "2",
+                            "display": "Sentado"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:glicemia-capilar-001",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "glicemia-capilar-001",
+                "meta": {
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+                    ]
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+                            "code": "0214010015",
+                            "display": "GLICEMIA CAPILAR"
+                        }
+                    ],
+                    "text": "Glicemia Capilar"
+                },
+                "valueQuantity": {
+                    "value": 118,
+                    "unit": "mg/dL",
+                    "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+                    "code": "mg/dL"
+                },
+                "bodySite": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+                            "code": "9",
+                            "display": "Dedo da mão"
+                        }
+                    ]
+                },
+                "method": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                            "code": "2",
+                            "display": "Sentado"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:glicose-intersticial-cgm-001",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "glicose-intersticial-cgm-001",
+                "meta": {
+                    "profile": [
+                        "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+                    ]
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "99504-3",
+                            "display": "Glucose [Mass/volume] in Interstitial fluid"
+                        }
+                    ],
+                    "text": "Glicose intersticial"
+                },
+                "valueQuantity": {
+                    "value": 120,
+                    "unit": "mg/dL",
+                    "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+                    "code": "mg/dL"
+                },
+                "bodySite": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+                            "code": "1",
+                            "display": "Braço direito"
+                        }
+                    ]
+                },
+                "method": {
+                    "coding": [
+                        {
+                            "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPosicaoIndividuo",
+                            "code": "2",
+                            "display": "Sentado"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

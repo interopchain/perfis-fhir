@@ -1,0 +1,16 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "aos-instrumentos",
+  "url": "https://cloud.fluxmed.com.br/CodeSystem/aos-instrumentos",
+  "version": "0.1.0",
+  "name": "aos_instrumentos",
+  "title": "Instrumentos de triagem AOS (INTEROPCHAIN)",
+  "status": "draft",
+  "content": "complete",
+  "concept": [
+    {
+      "code": "berlin",
+      "display": "Questionário de Berlin"
+    }
+  ]
+}

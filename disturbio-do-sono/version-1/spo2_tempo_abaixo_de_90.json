@@ -1,0 +1,21 @@
+{
+    "resourceType": "Observation",
+    "id": "199465",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "96634-8",
+                "display": "Tempo com saturacao abaixo de 90%"
+            }
+        ]
+    },
+    "valueQuantity": {
+        "value": 189.7,
+        "unit": "s"
+    },
+    "method": {
+        "text": "Galaxy Watch8"
+    }
+}

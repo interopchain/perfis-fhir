@@ -1,7 +1,6 @@
 {
     "resourceType": "Condition",
     "meta": {
-        "lastUpdated": "2022-05-09T17:37:55.000322Z",
         "profile": [
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"
         ]
@@ -28,19 +27,19 @@
         "coding": [
             {
                 "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10",
-                "code": "I859"
+                "code": "E11"
             }
         ]
     },
     "subject": {
         "identifier": {
             "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
-            "value": "819217217061851"
+            "value": "52998224725"
         }
     },
     "note": [
         {
-            "text": "Varizes esofagianas sem sangramento."
+            "text": "Registro de diagnóstico ou problema identificado durante o contato assistencial."
         }
     ]
 }

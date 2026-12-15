@@ -1,0 +1,24 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "aos-metricas",
+  "url": "https://cloud.fluxmed.com.br/CodeSystem/aos-metricas",
+  "version": "0.1.0",
+  "name": "aos_metricas",
+  "title": "Métricas de telemetria AOS (INTEROPCHAIN)",
+  "status": "draft",
+  "content": "complete",
+  "concept": [
+    {
+      "code": "spo2-minima",
+      "display": "SpO2 mínima durante o sono"
+    },
+    {
+      "code": "spo2-media",
+      "display": "SpO2 média durante o sono"
+    },
+    {
+      "code": "spo2-tempo-abaixo-90",
+      "display": "Tempo com SpO2 abaixo de 90%"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "resourceType": "Observation",
+    "id": "199463",
+    "status": "final",
+    "code": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "59408-5",
+                "display": "Saturacao de oxigenio (Media)"
+            }
+        ]
+    },
+    "valueQuantity": {
+        "value": 96.3,
+        "unit": "%"
+    },
+    "method": {
+        "text": "Galaxy Watch8"
+    }
+}
